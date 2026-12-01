@@ -1,0 +1,8 @@
+KİLİT EKRANI BİLDİRİMİ — tek telefon
+
+1. Dosyaları GitHub'a yükleyin, linki çekim telefonunda Chrome ile açın.
+2. (Bir kez) Chrome ⋮ > "Ana ekrana ekle". Ana ekrandaki ikondan açınca tarayıcı hiç görünmez.
+3. Ekran siyah açılır. Siyah ekrana dokunun → ekran yanar, bildirim gelir (ses + titreşim).
+4. Baştan almak için: ekrana iki kez hızlıca dokunun → tekrar siyah olur.
+
+Yazılar, saat ve tarih: veri.js
